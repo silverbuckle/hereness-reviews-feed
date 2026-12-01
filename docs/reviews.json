@@ -1327,6 +1327,34 @@
     "top_review_title": "ファスナー最高"
   },
   {
+    "id": "9780109770969",
+    "title": "WOOL MESH T-SHIRT LONG SLEEVE(UNISEX)",
+    "link": "https://hereness.jp/products/hu-10021",
+    "image_link": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/0726HERENESS_003.jpg?v=1785370454",
+    "description": "This mesh T-shirt is made of high quality wool and recycled polyester intertwined yarns. This active wool T-shirt is highly breathable, does not stick to the skin, and is unprecedentedly comfortable to wear.",
+    "price": 15400,
+    "categories": [
+      "Long Sleeve",
+      "MEN",
+      "T-shirt & Tank",
+      "Tops",
+      "WOMEN",
+      "ウール",
+      "トレイルラン",
+      "ハイキング",
+      "ヨガ",
+      "ランニング"
+    ],
+    "handle": "hu-10021",
+    "product_type": "トップス",
+    "product_shot_url": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_S005_006.jpg?v=1773713145",
+    "average_score": 4.7,
+    "total_reviews": 3,
+    "top_review_text": "高尾マンモストレイルの試走の前日に本店で購入しました。当日は冬のよく晴れた日で、寒い日でしたが、肌離れも抜群で、風通しも良く、寒いというより涼しくて終始快適でした。途中でダイブしてしまい、腕に傷ができたのですが、生地は破れることもなく、強度もあることを確認しました。サイズを決める時は是非直接試着をすることをお勧めします。もう一着欲しい感じです。良い商品です。",
+    "top_review_score": 5,
+    "top_review_title": "かなりいい感じですよ"
+  },
+  {
     "id": "9375923929305",
     "title": "ALL TIME WOOL T-SHIRT(UNISEX)",
     "link": "https://hereness.jp/products/hu-10017",
@@ -1406,34 +1434,6 @@
     "top_review_text": "168㎝55㎏サイズS着用しての感想です。\n丈が少し短い感じですが、その他は大変満足しております。",
     "top_review_score": 4,
     "top_review_title": "smooth wool tights"
-  },
-  {
-    "id": "9780109770969",
-    "title": "WOOL MESH T-SHIRT LONG SLEEVE(UNISEX)",
-    "link": "https://hereness.jp/products/hu-10021",
-    "image_link": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/0726HERENESS_003.jpg?v=1785370454",
-    "description": "This mesh T-shirt is made of high quality wool and recycled polyester intertwined yarns. This active wool T-shirt is highly breathable, does not stick to the skin, and is unprecedentedly comfortable to wear.",
-    "price": 15400,
-    "categories": [
-      "Long Sleeve",
-      "MEN",
-      "T-shirt & Tank",
-      "Tops",
-      "WOMEN",
-      "ウール",
-      "トレイルラン",
-      "ハイキング",
-      "ヨガ",
-      "ランニング"
-    ],
-    "handle": "hu-10021",
-    "product_type": "トップス",
-    "product_shot_url": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_S005_006.jpg?v=1773713145",
-    "average_score": 4.5,
-    "total_reviews": 2,
-    "top_review_text": "早速これを着て走ってみましたが、肌触りがとても心地よく、快調に走れました。少し気温の高めの日で汗をかきかましたが、ベタつかず、とても気に入りました。気温が低めの日は暖かく感じ、これからの季節に活躍しそうです。",
-    "top_review_score": 5,
-    "top_review_title": "着心地良し。ベタつきなし。"
   },
   {
     "id": "7197464363225",
@@ -1745,6 +1745,30 @@
     "top_review_text": "GW3日間の縦走で終始着用してました。天気の変動が激しく、強風、雨、雪がぱらつく場面もあり最後は夏日でしたが、どのコンディションでもストレスなく行動できた点が素晴らしかったです。",
     "top_review_score": 5,
     "top_review_title": "体温管理の万能さ"
+  },
+  {
+    "id": "10454452469977",
+    "title": "13D Packable Vest",
+    "link": "https://hereness.jp/products/hu-30014",
+    "image_link": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/1109HERENESS_001.jpg?v=1795531211",
+    "description": "An insulated vest with a shell of 13-denier recycled ripstop nylon and a lining of Octa® Thermo Fly®. It packs into its own left pocket. Keep it in your bag for sudden cold snaps, whether you're in town or in the mountains.",
+    "price": 24200,
+    "categories": [
+      "Long Sleeve",
+      "MEN",
+      "polyester",
+      "Tops",
+      "UNISEX",
+      "WOMEN"
+    ],
+    "handle": "hu-30014",
+    "product_type": "トップス",
+    "product_shot_url": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/1109HERENESS_002_001.jpg?v=1795531211",
+    "average_score": 0,
+    "total_reviews": 0,
+    "top_review_text": "",
+    "top_review_score": 0,
+    "top_review_title": ""
   },
   {
     "id": "9127021740249",
