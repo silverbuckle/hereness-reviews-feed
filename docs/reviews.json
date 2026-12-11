@@ -49,7 +49,7 @@
     "product_type": "ボトムス",
     "product_shot_url": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_S020_001.jpg?v=1773463169",
     "average_score": 4.6,
-    "total_reviews": 110,
+    "total_reviews": 111,
     "top_review_text": "161cm女性です。丈が長めのランパンがほしかったのでメンズのSにしたところ、まさに理想的な長さとボリューム感でした。\n一般的な女性用のランパンより少し丈が長く、若干ふわっとしたシルエットになって安心感があります。色はグレーですがマットな質感のおかげで高級感があり、非常に良いです。暑い時期のランニングに活躍しそうです。",
     "top_review_score": 5,
     "top_review_title": "女性ですがメンズのSにしました"
@@ -1222,6 +1222,34 @@
     "top_review_title": "発色が綺麗"
   },
   {
+    "id": "9780109770969",
+    "title": "WOOL MESH T-SHIRT LONG SLEEVE(UNISEX)",
+    "link": "https://hereness.jp/products/hu-10021",
+    "image_link": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/0726HERENESS_003.jpg?v=1785370454",
+    "description": "This mesh T-shirt is made of high quality wool and recycled polyester intertwined yarns. This active wool T-shirt is highly breathable, does not stick to the skin, and is unprecedentedly comfortable to wear.",
+    "price": 15400,
+    "categories": [
+      "Long Sleeve",
+      "MEN",
+      "T-shirt & Tank",
+      "Tops",
+      "WOMEN",
+      "ウール",
+      "トレイルラン",
+      "ハイキング",
+      "ヨガ",
+      "ランニング"
+    ],
+    "handle": "hu-10021",
+    "product_type": "トップス",
+    "product_shot_url": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_S005_006.jpg?v=1773713145",
+    "average_score": 4.8,
+    "total_reviews": 4,
+    "top_review_text": "高尾マンモストレイルの試走の前日に本店で購入しました。当日は冬のよく晴れた日で、寒い日でしたが、肌離れも抜群で、風通しも良く、寒いというより涼しくて終始快適でした。途中でダイブしてしまい、腕に傷ができたのですが、生地は破れることもなく、強度もあることを確認しました。サイズを決める時は是非直接試着をすることをお勧めします。もう一着欲しい感じです。良い商品です。",
+    "top_review_score": 5,
+    "top_review_title": "かなりいい感じですよ"
+  },
+  {
     "id": "9127020495065",
     "title": "13D Packable Hoody",
     "link": "https://hereness.jp/products/hu-30006",
@@ -1301,6 +1329,32 @@
     "top_review_title": "程よく大きめでgoodでした。 滑らかな素材と他にない配色ともに調子いいです。 お陰様でランニングに精が出ます！"
   },
   {
+    "id": "9339394556121",
+    "title": "REAL WOOL FLANNEL SHIRT",
+    "link": "https://hereness.jp/products/hu-30011",
+    "image_link": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_031_008.jpg?v=1773459523",
+    "description": "This flannel shirt is crafted from 18-micron non-mulesed wool, offering a soft yet resilient texture. The brushed finish enhances both warmth and breathability, combining gentle comfort with lasting durability.",
+    "price": 24200,
+    "categories": [
+      "MEN",
+      "shirts",
+      "Tops",
+      "WOMEN",
+      "wool",
+      "ウール",
+      "ナイロン",
+      "ライフスタイル"
+    ],
+    "handle": "hu-30011",
+    "product_type": "シャツ",
+    "product_shot_url": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_S016_002.jpg?v=1773463309",
+    "average_score": 5.0,
+    "total_reviews": 3,
+    "top_review_text": "175cm70kgの40代男性の自分、Lサイズを購入。XLがいいと予想していたが、実際に試着したらLサイズがジャスト。\n落ち着いたワインレッドの色合い、しっとりと滑らかな手触り。良き。\n日本橋店にて購入。店員の方が丁寧に対応してくれて、良い買い物でした。",
+    "top_review_score": 5,
+    "top_review_title": "質感と肌触りに満足！"
+  },
+  {
     "id": "9041420452057",
     "title": "UNDERCURRENT JACKET 2",
     "link": "https://hereness.jp/products/hu-30008",
@@ -1325,34 +1379,6 @@
     "top_review_text": "長時間移動用に購入。ジャケットの形そのものや皺になりにくい素材もとっても気に入っていますが、ぱっと見ではわからない場所（左右）にiPad miniが入るぐらいの大きいファスナー付きポケットがあり、大事なチケットや財布、スマホなどを安全に収納できるのが最高です。これから大活躍しそうです。",
     "top_review_score": 5,
     "top_review_title": "ファスナー最高"
-  },
-  {
-    "id": "9780109770969",
-    "title": "WOOL MESH T-SHIRT LONG SLEEVE(UNISEX)",
-    "link": "https://hereness.jp/products/hu-10021",
-    "image_link": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/0726HERENESS_003.jpg?v=1785370454",
-    "description": "This mesh T-shirt is made of high quality wool and recycled polyester intertwined yarns. This active wool T-shirt is highly breathable, does not stick to the skin, and is unprecedentedly comfortable to wear.",
-    "price": 15400,
-    "categories": [
-      "Long Sleeve",
-      "MEN",
-      "T-shirt & Tank",
-      "Tops",
-      "WOMEN",
-      "ウール",
-      "トレイルラン",
-      "ハイキング",
-      "ヨガ",
-      "ランニング"
-    ],
-    "handle": "hu-10021",
-    "product_type": "トップス",
-    "product_shot_url": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_S005_006.jpg?v=1773713145",
-    "average_score": 4.7,
-    "total_reviews": 3,
-    "top_review_text": "高尾マンモストレイルの試走の前日に本店で購入しました。当日は冬のよく晴れた日で、寒い日でしたが、肌離れも抜群で、風通しも良く、寒いというより涼しくて終始快適でした。途中でダイブしてしまい、腕に傷ができたのですが、生地は破れることもなく、強度もあることを確認しました。サイズを決める時は是非直接試着をすることをお勧めします。もう一着欲しい感じです。良い商品です。",
-    "top_review_score": 5,
-    "top_review_title": "かなりいい感じですよ"
   },
   {
     "id": "9375923929305",
@@ -1381,6 +1407,32 @@
     "top_review_text": "171 cm 70kg\nジム以外に普段の生活、デスクワークでも着心地がよく、エアコンの部屋でも外でも体温のコントロールがしやすくサラサラしています。\n色違い購入検討あり。普段のTシャツが大きめで着るためサイズアップ検討あり（普段はGraphpaper 3）。",
     "top_review_score": 5,
     "top_review_title": "気持ち良いです！"
+  },
+  {
+    "id": "9700743545049",
+    "title": "DryFace RAIN JACKET(UNISEX)",
+    "link": "https://hereness.jp/products/hu-30012",
+    "image_link": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/0528HERENESS_07_M_002.jpg?v=1780554115",
+    "description": "The first full-fledged rain jacket from HERENESS. A 10-denier lightweight nylon face fabric treated with a fluorine-free (C0) durable water repellent that maintains grade 3 repellency even after 100 washes. By keeping rain off the face fabric, the membrane's breathability is allowed to perform at its full potential. At just 185g in size M, it adds minimal weight as mandatory race gear.",
+    "price": 39600,
+    "categories": [
+      "jacket",
+      "MEN",
+      "Nylon",
+      "Outer & Jacket",
+      "Tops",
+      "UNISEX",
+      "WOMEN",
+      "ランニング"
+    ],
+    "handle": "hu-30012",
+    "product_type": "ジャケット",
+    "product_shot_url": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_S037_001.jpg?v=1776299188",
+    "average_score": 5.0,
+    "total_reviews": 2,
+    "top_review_text": "雨の山中で8時間ほど着用。大きめ（183センチでLサイズ）のためザックの上からも羽織れて着脱が楽でした。左ポケットもザックで出し入れしづらいものを入れることができ、ダブルファスナーで蒸す時も下を開けることで調整可能。軽いので冬ならウインドシェル的な使い方もできそうです。唯一、左ポケットを裏返して収納できれば完璧でした！（一応収まるけど、ファスナー閉められない）",
+    "top_review_score": 5,
+    "top_review_title": "軽くて汎用性高い！"
   },
   {
     "id": "6763757109416",
@@ -1515,32 +1567,6 @@
     "top_review_title": "レトロで今っぽい絶妙なデザイン"
   },
   {
-    "id": "9700743545049",
-    "title": "DryFace RAIN JACKET(UNISEX)",
-    "link": "https://hereness.jp/products/hu-30012",
-    "image_link": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/0528HERENESS_07_M_002.jpg?v=1780554115",
-    "description": "The first full-fledged rain jacket from HERENESS. A 10-denier lightweight nylon face fabric treated with a fluorine-free (C0) durable water repellent that maintains grade 3 repellency even after 100 washes. By keeping rain off the face fabric, the membrane's breathability is allowed to perform at its full potential. At just 185g in size M, it adds minimal weight as mandatory race gear.",
-    "price": 39600,
-    "categories": [
-      "jacket",
-      "MEN",
-      "Nylon",
-      "Outer & Jacket",
-      "Tops",
-      "UNISEX",
-      "WOMEN",
-      "ランニング"
-    ],
-    "handle": "hu-30012",
-    "product_type": "ジャケット",
-    "product_shot_url": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_S037_001.jpg?v=1776299188",
-    "average_score": 5.0,
-    "total_reviews": 1,
-    "top_review_text": "雨の山中で8時間ほど着用。大きめ（183センチでLサイズ）のためザックの上からも羽織れて着脱が楽でした。左ポケットもザックで出し入れしづらいものを入れることができ、ダブルファスナーで蒸す時も下を開けることで調整可能。軽いので冬ならウインドシェル的な使い方もできそうです。唯一、左ポケットを裏返して収納できれば完璧でした！（一応収まるけど、ファスナー閉められない）",
-    "top_review_score": 5,
-    "top_review_title": "軽くて汎用性高い！"
-  },
-  {
     "id": "9700763042009",
     "title": "DryTouch SHORTS(UNISEX)",
     "link": "https://hereness.jp/products/hu-20009",
@@ -1667,32 +1693,6 @@
     "top_review_text": "これまで使っていたP社のレインジャケットよりも軽く、シルエットがいいので気に入りました。\nあと、Herenessさんはいつも発送が爆速で助かります。",
     "top_review_score": 5,
     "top_review_title": "軽く、シルエットがいい"
-  },
-  {
-    "id": "9339394556121",
-    "title": "REAL WOOL FLANNEL SHIRT",
-    "link": "https://hereness.jp/products/hu-30011",
-    "image_link": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_031_008.jpg?v=1773459523",
-    "description": "This flannel shirt is crafted from 18-micron non-mulesed wool, offering a soft yet resilient texture. The brushed finish enhances both warmth and breathability, combining gentle comfort with lasting durability.",
-    "price": 24200,
-    "categories": [
-      "MEN",
-      "shirts",
-      "Tops",
-      "WOMEN",
-      "wool",
-      "ウール",
-      "ナイロン",
-      "ライフスタイル"
-    ],
-    "handle": "hu-30011",
-    "product_type": "シャツ",
-    "product_shot_url": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_S016_002.jpg?v=1773463309",
-    "average_score": 5.0,
-    "total_reviews": 1,
-    "top_review_text": "173cm Lサイズ\n試着時はMでも良いかと思いましたが、少しだけ縮むと聞いたので、Lサイズで良かったです。",
-    "top_review_score": 5,
-    "top_review_title": "173cm Lサイズ 試着時はMでも良いかと思いましたが、少しだけ縮むと聞いたので、Lサイズで良かったです。"
   },
   {
     "id": "9818075332825",
