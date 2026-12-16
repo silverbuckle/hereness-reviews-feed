@@ -77,7 +77,7 @@
     "product_type": "ソックス",
     "product_shot_url": "https://cdn.shopify.com/s/files/1/0477/1777/7576/products/HERENESS_020.jpg?v=1656400986",
     "average_score": 4.7,
-    "total_reviews": 67,
+    "total_reviews": 68,
     "top_review_text": "本気でレビューさせて頂きます。使用はビジネス、ジム、トレイル、タウンユース。試験的に7日間洗わず着用し7日経過後も無臭。普通に1日履いて洗濯と乾燥機も試し3足をローテで365日毎日履きヘタリ破れゼロ、履心地（リブ部圧迫感なし足首をソフトにホールド）通気性、保温性、耐久性、消臭性全て満点の評価。",
     "top_review_score": 5,
     "top_review_title": "とても満足より上の評価を付けたい"
@@ -914,6 +914,31 @@
     "top_review_title": "必要十分."
   },
   {
+    "id": "9335706550489",
+    "title": "DryTouch LONG PANTS(UNISEX)",
+    "link": "https://hereness.jp/products/hu-20010",
+    "image_link": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_004_010.jpg?v=1773458897",
+    "description": "This active pant is crafted with DryTouch, a new material featuring a double-woven structure with fine inner dots that keep the fabric from clinging and maintain a dry, comfortable feel against the skin. It also uses TEXBRID®, a highly elastic yarn that offers excellent stretch, ease of movement, and wrinkle resistance.",
+    "price": 19800,
+    "categories": [
+      "bottoms",
+      "Long Pants",
+      "MEN",
+      "WOMEN",
+      "ナイロン",
+      "ハイキング",
+      "ランニング"
+    ],
+    "handle": "hu-20010",
+    "product_type": "ボトムス",
+    "product_shot_url": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_S027_004.jpg?v=1773463358",
+    "average_score": 4.5,
+    "total_reviews": 6,
+    "top_review_text": "サイズ感：173cm、59kgでSサイズを選択、XSは丈が少し短く裾周り余裕がなく高めに脚を上げるトレランの時に動きを妨げそうでした。\n機能性：非常に軽く、肌離れがよい素材なので汗ばむ季節でも快適に動けそうです。収納性は、標準的だと思います。個人的には裾のファスナーがもう少し長ければトレランシューズを履いたままの脱ぎ着で助かると思いました。\n価格と品質・機能性のバランス：今どきはこんな感じでしょうか。国内メーカーさんですからもう僅かにお手頃に提供いただければありがたい、",
+    "top_review_score": 4,
+    "top_review_title": "良い製品です。シルエットが今人的な好みと少し違っていた。"
+  },
+  {
     "id": "6969327714472",
     "title": "Econyl®︎ SUEDE YOGA TIGHTS(WOMEN)",
     "link": "https://hereness.jp/products/hw-20007",
@@ -1046,29 +1071,32 @@
     "top_review_title": "大好き"
   },
   {
-    "id": "9335706550489",
-    "title": "DryTouch LONG PANTS(UNISEX)",
-    "link": "https://hereness.jp/products/hu-20010",
-    "image_link": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_004_010.jpg?v=1773458897",
-    "description": "This active pant is crafted with DryTouch, a new material featuring a double-woven structure with fine inner dots that keep the fabric from clinging and maintain a dry, comfortable feel against the skin. It also uses TEXBRID®, a highly elastic yarn that offers excellent stretch, ease of movement, and wrinkle resistance.",
-    "price": 19800,
+    "id": "9335738695897",
+    "title": "SHELTERING JACKET",
+    "link": "https://hereness.jp/products/hu-30010",
+    "image_link": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_018_002.jpg?v=1773459403",
+    "description": "An outerwear-grade insulated jacket filled with PrimaLoft® Gold (100% recycled) and encased in 13-denier recycled nylon with a C0 water-repellent coating.",
+    "price": 49500,
     "categories": [
-      "bottoms",
-      "Long Pants",
+      "jacket",
       "MEN",
+      "Outer & Jacket",
+      "RECYCLED POLYESTER",
+      "Tops",
+      "UNISEX",
       "WOMEN",
       "ナイロン",
       "ハイキング",
-      "ランニング"
+      "ライフスタイル"
     ],
-    "handle": "hu-20010",
-    "product_type": "ボトムス",
-    "product_shot_url": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_S027_004.jpg?v=1773463358",
-    "average_score": 4.6,
+    "handle": "hu-30010",
+    "product_type": "ジャケット",
+    "product_shot_url": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_S010_003.jpg?v=1773463326",
+    "average_score": 5.0,
     "total_reviews": 5,
-    "top_review_text": "身長161cm女性です。Sugarcane long pantsはwomensのMが少し余裕ありといった感じでしたが、こちらはunisexなのでXSがちょうどでした。Sugarcane よりも細身で、カジュアルかつスタイリッシュな感じです。この夏に大活躍しそうです。",
+    "top_review_text": "機能性が高いものが好きなので、ここのところすっかりヒアネス好きになってしまいましたが、今回はお値段も少し張るので検討に時間がかかりました。\n\nどこにもブランドロゴなどもなく、デザインもシンプルなものですが、やはり機能は素晴らしい。なにしろ軽くて暖かいです。\n色はシルバーが良さそうでしたが仕事などでも使えるように黒にしました。\n\n少しサイズが大きめなので、自分がどのように使うかを考えてサイズ選びをした方が良いです。",
     "top_review_score": 5,
-    "top_review_title": "とても良い"
+    "top_review_title": "とても軽くてとても暖かい"
   },
   {
     "id": "7476142670041",
@@ -1142,34 +1170,6 @@
     "top_review_text": "小さいサイズのタンブラーしか持っていなかったので、500mlサイズのタンブラーが欲しくて購入しました。\nカラーが可愛い！\n保温（保冷）もできるので、これからの季節重宝しそうです！",
     "top_review_score": 5,
     "top_review_title": "可愛い！"
-  },
-  {
-    "id": "9335738695897",
-    "title": "SHELTERING JACKET",
-    "link": "https://hereness.jp/products/hu-30010",
-    "image_link": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_018_002.jpg?v=1773459403",
-    "description": "An outerwear-grade insulated jacket filled with PrimaLoft® Gold (100% recycled) and encased in 13-denier recycled nylon with a C0 water-repellent coating.",
-    "price": 49500,
-    "categories": [
-      "jacket",
-      "MEN",
-      "Outer & Jacket",
-      "RECYCLED POLYESTER",
-      "Tops",
-      "UNISEX",
-      "WOMEN",
-      "ナイロン",
-      "ハイキング",
-      "ライフスタイル"
-    ],
-    "handle": "hu-30010",
-    "product_type": "ジャケット",
-    "product_shot_url": "https://cdn.shopify.com/s/files/1/0477/1777/7576/files/HERENESS_S010_003.jpg?v=1773463326",
-    "average_score": 5.0,
-    "total_reviews": 4,
-    "top_review_text": "179cm,59kgのやせ型でMサイズでちょうどよかったです。\n軽いのにとても暖かくて比較的温暖な地域なので冬はこれだけで乗り切れそうです。\n裾のアジャスター、ダブルジッパーが便利です。オレンジ色の紐もアクセントになって気に入ってます。",
-    "top_review_score": 5,
-    "top_review_title": "軽い、温かい、ミニマル"
   },
   {
     "id": "7476140769497",
